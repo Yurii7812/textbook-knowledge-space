@@ -13,8 +13,12 @@ ZIPを展開し、`textbook-knowledge-space/` フォルダをAgent Skills対応�
 
 ## ローカル検証（Python 3.9+）
 ```sh
-python scripts/space.py validate assets/model.example.json
+python scripts/space.py validate assets/model.example.json \
+  --sources assets/sources.example.json \
+  --learner assets/learner.example.json \
+  --log assets/assessment.example.jsonl
 python scripts/space.py next assets/model.example.json assets/learner.example.json
 python scripts/space.py states assets/model.example.json
+python scripts/space.py migrate assets/model.example.json assets/learner.v0.9.example.json
 ```
-架空の動作例は4項目で、6つの前提閉状態がある。Aを習得したときの候補はBとC。実際の分野では出典と到達目標を設計し、学習者の直接の評価証拠を蓄積する。
+架空の動作例は4項目で、6つの前提閉状態がある。Aを習得したときの候補はBとC。`migrate` の例では、旧版の B0 が B に改称され到達目標が変わったため mastered が review に戻り、廃止された X は履歴にだけ残る。誤りは exit 1、警告は exit 0（`--strict` で exit 1）。実際の分野では出典と到達目標を設計し、学習者の直接の評価証拠を蓄積する。

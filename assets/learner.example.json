@@ -1,1 +1,20 @@
-{"model_version":"1.0","states":{"A":"mastered","B":"learning","C":"unknown","D":"unknown"}}
+{
+ "model_version": "1.0",
+ "states": {
+  "A": {
+   "state": "mastered",
+   "evidence": [
+    "as-0001",
+    "as-0002"
+   ]
+  },
+  "B": {
+   "state": "learning",
+   "evidence": [
+    "as-0003"
+   ]
+  },
+  "C": "unknown",
+  "D": "unknown"
+ }
+}

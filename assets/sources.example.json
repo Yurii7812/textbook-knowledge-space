@@ -1,0 +1,24 @@
+{
+ "sources": [
+  {
+   "id": "S1",
+   "citation": "架空の著者『入門教科書』第2版, 2020",
+   "url": null,
+   "type": "textbook",
+   "access": "read_full",
+   "scope": "第1〜4章",
+   "checked": "2026-12-07",
+   "notes": "動作確認用の架空資料"
+  },
+  {
+   "id": "S2",
+   "citation": "架空大学 講義計画「概論」2026年度",
+   "url": "https://example.org/syllabus",
+   "type": "syllabus",
+   "access": "read_partial",
+   "scope": "第1〜8回の到達目標",
+   "checked": "2026-12-07",
+   "notes": "動作確認用の架空資料"
+  }
+ ]
+}

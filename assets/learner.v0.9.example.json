@@ -1,0 +1,17 @@
+{
+ "model_version": "0.9",
+ "states": {
+  "A": {
+   "state": "mastered",
+   "evidence": [
+    "as-0001",
+    "as-0002"
+   ]
+  },
+  "B0": {
+   "state": "mastered",
+   "evidence": []
+  },
+  "X": "learning"
+ }
+}

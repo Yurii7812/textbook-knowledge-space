@@ -1,1 +1,125 @@
-{"domain":"依存関係の動作確認用（架空の教材）","version":"1.0","items":[{"id":"A","title":"基礎概念A","objective":"Aを説明できる","requires":[],"sources":[]},{"id":"B","title":"概念B","objective":"Bを適用できる","requires":["A"],"sources":[],"evidence":[{"id":"A","reason":"動作確認用の仮定","sources":[]}]},{"id":"C","title":"概念C","objective":"Cを説明できる","requires":["A"],"sources":[],"evidence":[{"id":"A","reason":"動作確認用の仮定","sources":[]}]},{"id":"D","title":"応用D","objective":"BとCを使いDを解ける","requires":["B","C"],"sources":[],"evidence":[{"id":"B","reason":"動作確認用の仮定","sources":[]},{"id":"C","reason":"動作確認用の仮定","sources":[]}]}],"relations":[]}
+{
+ "domain": "依存関係の動作確認用（架空の教材）",
+ "version": "1.0",
+ "items": [
+  {
+   "id": "A",
+   "title": "基礎概念A",
+   "objective": "Aを説明できる",
+   "requires": [],
+   "sources": [
+    "S1"
+   ]
+  },
+  {
+   "id": "B",
+   "title": "概念B",
+   "objective": "Bを適用できる",
+   "requires": [
+    "A"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "evidence": [
+    {
+     "id": "A",
+     "reason": "Bの定義がAを用いる（動作確認用の仮定）",
+     "sources": [
+      "S1",
+      "S2"
+     ],
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "概念C",
+   "objective": "Cを説明できる",
+   "requires": [
+    "A"
+   ],
+   "sources": [
+    "S2"
+   ],
+   "evidence": [
+    {
+     "id": "A",
+     "reason": "Cの導出がAを前提する（動作確認用の仮定）",
+     "sources": [
+      "S2"
+     ],
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "応用D",
+   "objective": "BとCを使いDを解ける",
+   "requires": [
+    "B",
+    "C"
+   ],
+   "sources": [
+    "S2"
+   ],
+   "evidence": [
+    {
+     "id": "B",
+     "reason": "Dの解法がBを用いる（仮定）",
+     "sources": [
+      "S2"
+     ],
+     "confidence": "high"
+    },
+    {
+     "id": "C",
+     "reason": "Dの解法がCを用いる（仮定）",
+     "sources": [
+      "S2"
+     ],
+     "confidence": "high"
+    }
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "from": "B",
+   "to": "C",
+   "kind": "recommended_order",
+   "status": "confirmed",
+   "reason": "S1・S2ともBを先に扱う（仮定）",
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "from": "C",
+   "to": "B",
+   "kind": "prerequisite",
+   "status": "hypothesis",
+   "confidence": "low",
+   "reason": "Cの理解がBの応用を助ける可能性（未確認）",
+   "sources": []
+  }
+ ],
+ "migrations": [
+  {
+   "from_version": "0.9",
+   "to_version": "1.0",
+   "reason": "B0をBに改称し到達目標を『説明』から『適用』へ変更。Xは範囲外として廃止",
+   "map": {
+    "B0": {
+     "to": "B",
+     "reassess": true
+    },
+    "X": null
+   }
+  }
+ ]
+}
