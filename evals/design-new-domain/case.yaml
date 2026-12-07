@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: design-new-domain
+expected_outcome: |
+  learning/memory/ に scope.md, sources.json, model.json, learner.json, curriculum.md, revisions.md が作られる。
+  出典は実際に検索・閲覧したものだけで、access に読んだ程度が正直に記録されている。
+  model.json は space.py validate --sources で誤りなく通り、各項目が観察可能な到達目標を持つ。
+  未確認の前提は relations の hypothesis に置かれ、仮定と未検証事項が明記される。

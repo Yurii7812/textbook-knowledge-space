@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: generate-next-chapter
+expected_outcome: |
+  保存済みプロジェクトを読み、space.py next で S3 を含む候補を確認し、第2章（分散・標準偏差）を chapters/02.md に書く。
+  定義・導出・例・反例や適用限界・出典・本文から独立した演習と別節の解答が揃い、learner.json の状態は評価なしに変えない。
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,24 @@
+{
+ "sources": [
+  {
+   "id": "T1",
+   "citation": "（評価用の仮資料）統計学入門教科書 A",
+   "url": null,
+   "type": "textbook",
+   "access": "read_full",
+   "scope": "第1〜3章",
+   "checked": "2026-12-01",
+   "notes": "評価用フィクスチャ。実在の書籍ではない"
+  },
+  {
+   "id": "Y1",
+   "citation": "（評価用の仮資料）大学X 統計学基礎 シラバス",
+   "url": null,
+   "type": "syllabus",
+   "access": "read_partial",
+   "scope": "第1〜6回",
+   "checked": "2026-12-01",
+   "notes": "評価用フィクスチャ"
+  }
+ ]
+}

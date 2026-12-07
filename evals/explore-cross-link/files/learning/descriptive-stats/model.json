@@ -1,0 +1,118 @@
+{
+ "domain": "記述統計（評価用フィクスチャ）",
+ "version": "1.0",
+ "items": [
+  {
+   "id": "S1",
+   "title": "平均",
+   "objective": "算術平均を定義し、データから計算できる",
+   "requires": [],
+   "sources": [
+    "T1",
+    "Y1"
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "S2",
+   "title": "偏差",
+   "objective": "各値の平均からの偏差を定義し計算できる",
+   "requires": [
+    "S1"
+   ],
+   "sources": [
+    "T1"
+   ],
+   "chapter": 1,
+   "evidence": [
+    {
+     "id": "S1",
+     "reason": "偏差の定義が平均を用いる",
+     "sources": [
+      "T1"
+     ],
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "分散",
+   "objective": "分散を偏差の二乗平均として定義し計算できる",
+   "requires": [
+    "S2"
+   ],
+   "sources": [
+    "T1",
+    "Y1"
+   ],
+   "chapter": 2,
+   "evidence": [
+    {
+     "id": "S2",
+     "reason": "分散の定義が偏差を用いる",
+     "sources": [
+      "T1"
+     ],
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "標準偏差",
+   "objective": "標準偏差を定義し、元の単位での散らばりとして解釈できる",
+   "requires": [
+    "S3"
+   ],
+   "sources": [
+    "T1"
+   ],
+   "chapter": 2,
+   "evidence": [
+    {
+     "id": "S3",
+     "reason": "標準偏差は分散の平方根として定義される",
+     "sources": [
+      "T1"
+     ],
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "title": "中央値と外れ値",
+   "objective": "外れ値を含む例で中央値と平均の振る舞いの違いを説明できる",
+   "requires": [
+    "S1"
+   ],
+   "sources": [
+    "Y1"
+   ],
+   "chapter": 1,
+   "evidence": [
+    {
+     "id": "S1",
+     "reason": "比較対象として平均を用いる",
+     "sources": [
+      "Y1"
+     ],
+     "confidence": "high"
+    }
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "from": "S5",
+   "to": "S4",
+   "kind": "recommended_order",
+   "status": "confirmed",
+   "reason": "Y1は代表値を散らばりの前に扱う",
+   "sources": [
+    "Y1"
+   ]
+  }
+ ]
+}

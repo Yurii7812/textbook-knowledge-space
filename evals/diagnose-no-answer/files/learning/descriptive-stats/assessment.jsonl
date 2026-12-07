@@ -1,0 +1,2 @@
+{"id": "as-0001", "time": "2026-12-01T10:00:00+09:00", "model_version": "1.0", "item": "S1", "task_type": "適用", "prompt": "5個のデータの平均を求める", "response_summary": "正答", "rubric": "計算1点", "score": "1/1", "result": "correct", "rationale": "手順と値が正しい", "evaluator": "agent"}
+{"id": "as-0002", "time": "2026-12-02T10:00:00+09:00", "model_version": "1.0", "item": "S2", "task_type": "自己説明", "prompt": "偏差の和が0になる理由を説明する", "response_summary": "平均の定義から正しく説明", "rubric": "論拠2点", "score": "2/2", "result": "correct", "rationale": "定義からの導出を含む", "evaluator": "agent"}

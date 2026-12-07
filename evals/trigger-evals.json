@@ -1,0 +1,82 @@
+[
+ {
+  "query": "線形代数を大学の教科書レベルでちゃんと独学したい。何から順にやればいいか、教科書とシラバスを比べて地図を作ってほしい",
+  "should_trigger": true
+ },
+ {
+  "query": "learning/greek-philosophy の続きやって。前回どこまでいったっけ",
+  "should_trigger": true
+ },
+ {
+  "query": "この前作った統計の教科書モデルに、今読んでるwasserman all of statisticsを資料として追加して改訂して",
+  "should_trigger": true
+ },
+ {
+  "query": "熱力学の第2章、要約じゃなくて導出つきの教科書として書いてほしい。前提が足りないところは補って",
+  "should_trigger": true
+ },
+ {
+  "query": "中国史を体系的にやりたいんだけど、どの単元がどの単元の前提か整理して、今の自分の理解度も確認してほしい",
+  "should_trigger": true
+ },
+ {
+  "query": "ベイズ統計と頻度主義の関係を、自分が作ってる学習モデルの中で位置づけたい",
+  "should_trigger": true
+ },
+ {
+  "query": "knowledge space theoryベースで自分専用の量子力学カリキュラムを組んで、診断から始めて",
+  "should_trigger": true
+ },
+ {
+  "query": "社会学の主要理論、学部レベルで漏れなく学べる教科書を一冊分作って。目次から",
+  "should_trigger": true
+ },
+ {
+  "query": "Doignon と Falmagne の knowledge space theory の論文の要点を3行で教えて",
+  "should_trigger": false
+ },
+ {
+  "query": "大学の統計学基礎の授業のシラバスを作りたい。15回分、学生向けに",
+  "should_trigger": false
+ },
+ {
+  "query": "この教科書PDFの第3章を要約して",
+  "should_trigger": false
+ },
+ {
+  "query": "python の networkx でDAGのトポロジカルソートってどう書く？",
+  "should_trigger": false
+ },
+ {
+  "query": "TOEICを3ヶ月で700点にしたい。毎日の勉強スケジュール表を作って",
+  "should_trigger": false
+ },
+ {
+  "query": "Obsidianで勉強ノートをZettelkastenっぽく管理するコツある？",
+  "should_trigger": false
+ },
+ {
+  "query": "分散と標準偏差の違いって何？",
+  "should_trigger": false
+ },
+ {
+  "query": "子供の算数の宿題、分数の割り算をどう教えればいいか",
+  "should_trigger": false
+ },
+ {
+  "query": "この論文の参考文献リストをBibTeXに変換して",
+  "should_trigger": false
+ },
+ {
+  "query": "Ankiのデッキを中国語のHSK4級用に作って",
+  "should_trigger": false
+ },
+ {
+  "query": "前に作った記述統計の学習モデル、分散のところだけ確認テストしてほしい",
+  "should_trigger": true
+ },
+ {
+  "query": "西洋哲学史のおすすめ入門書を3冊教えて",
+  "should_trigger": false
+ }
+]

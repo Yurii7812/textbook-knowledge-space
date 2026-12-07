@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: explore-cross-link
+expected_outcome: |
+  関係を説明し、前提・関連・類推を区別する。モデルの範囲外の内容は scope を確認し、追加するなら根拠付きの relations（related/analogy、未確認なら hypothesis）として入れ、確定前提にはしない。
+context:
+  scaffold_script: place-files.sh

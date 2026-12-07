@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: revise-model-with-migration
+expected_outcome: |
+  S3 を母分散と不偏分散に分ける改訂を行い、version を上げ、migrations に対応表（意味が変わる場合は reassess）を書く。
+  learner.json は space.py migrate で移行し、手で書き換えない。旧状態は history に残り、assessment.jsonl は変更されない。
+  revisions.md に理由・移行・次の行動が書かれ、新しい資料は sources.json に access 付きで追加される。
+context:
+  scaffold_script: place-files.sh

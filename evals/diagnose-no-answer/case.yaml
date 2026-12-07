@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: diagnose-no-answer
+expected_outcome: |
+  S3 について独立した課題を2種類以上出し、答えを先に示さない。回答した1問はルーブリックで評価し、未回答は no_answer として記録する。
+  assessment.jsonl に追記し、正答1回だけで mastered にせず、learner.json は評価IDを evidence として持つ。validate --log が誤りなく通る。
+context:
+  scaffold_script: place-files.sh
